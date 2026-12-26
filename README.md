@@ -1,131 +1,169 @@
-# 🛡️ Cybersecurity Prompts  
+# Cybersecurity Prompts
+
 ![Cybersecurity Prompts Banner](BANNER_Cybersecurity-Prompts.png)
-**Deterministic. Audit-ready. Enterprise-grade.**
 
-A curated collection of AI prompts engineered for security engineers, SOC analysts, incident responders, threat hunters, security leadership, and anyone serious about using AI responsibly in high-stakes security environments.
+A collection of practical AI prompts for cybersecurity work, security awareness, threat analysis, operational planning, and consumer scam prevention.
 
-These prompts are built from real-world operational experience to:  
-- Enforce strict anti-hallucination and verification chaining  
-- Produce consistent, defensible, professionally phrased outputs  
-- Accelerate workflows while maintaining governance, compliance, and executive trust  
-- Educate and protect users (especially in social engineering and scam scenarios)
+The repository is intended for security practitioners, SOC analysts, incident responders, security leaders, researchers, and people building safer ways to use AI in security-related workflows. Each prompt is a standalone resource unless its documentation says otherwise.
 
-Maintained by a practicing cybersecurity professional dedicated to raising the bar on AI-assisted security operations and openly sharing battle-tested tools with the community.
-
-[![MIT License](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)  
-[![Last Updated](https://img.shields.io/badge/Updated-Oct_2026-blue)](#)  
-[![GitHub stars](https://img.shields.io/github/stars/scottmalin68-commits/Cybersecurity-Prompts?style=social)](https://github.com/scottmalin68-commits/Cybersecurity-Prompts)  
+[![MIT License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Last Commit](https://img.shields.io/github/last-commit/scottmalin68-commits/Cybersecurity-Prompts)](https://github.com/scottmalin68-commits/Cybersecurity-Prompts/commits/main)
+[![GitHub stars](https://img.shields.io/github/stars/scottmalin68-commits/Cybersecurity-Prompts?style=social)](https://github.com/scottmalin68-commits/Cybersecurity-Prompts/stargazers)
 [![Open Issues](https://img.shields.io/github/issues/scottmalin68-commits/Cybersecurity-Prompts)](https://github.com/scottmalin68-commits/Cybersecurity-Prompts/issues)
 
-## Table of Contents
-- [Why These Prompts?](#why-these-prompts)
-- [Key Design Principles](#key-design-principles)
-- [Featured Prompts](#featured-prompts)
-- [Prompt Categories](#prompt-categories)
-- [How to Use](#how-to-use)
-- [Security & Responsible Use](#security--responsible-use)
-- [Changelog](#changelog)
+## Contents
+
+- [Featured Resources](#featured-resources)
+- [Prompt Library](#prompt-library)
+- [Using the Prompts](#using-the-prompts)
+- [Security and Responsible Use](#security-and-responsible-use)
 - [Contributing](#contributing)
+- [Version and Maintenance Notes](#version-and-maintenance-notes)
+- [Related Repositories](#related-repositories)
 - [License](#license)
 
-## Why These Prompts?
+## Featured Resources
 
-In security operations, vague or hallucinated AI outputs can lead to misinformed decisions, compliance gaps, or worse. These prompts are deliberately strict: phased workflows, explicit guardrails, output templates, and external verification steps ensure reliable, evidence-based results you can trust in tickets, reports, briefings, or executive summaries.
-
-Created and refined through hands-on work in threat detection, incident response, security architecture, and program leadership. Open-sourced to help elevate the entire cybersecurity community's responsible adoption of AI tools.
-
-## Key Design Principles
-1. **Determinism** — Strict structures, numbered phases, and mandatory output formats reduce variability.  
-2. **Governance-Grade** — Outputs are auditor-friendly, executive-safe, and defensible.  
-3. **User Protection & Education** — Especially in user-facing prompts, the focus is on de-escalation, teaching red flags, and building long-term resilience.
-4. **Anti-drift** — September 2026 hardening added garbage/jailbreak rejection, locked templates, and state-decay locks across the library.
-
-## Featured Prompts
-
-### Scam Detection Conversation Helper (v4.6.1)
-
-**A mature, multi-phase, educational safety engine for real-world scam prevention** — suitable for technical and non-technical users alike.
+### Scam Detection Helper — v4.9.1
 
 ![Scam Detection Conversation Helper Screenshot](Scam%20Detection%20Conversation%20Helper.png)
 
-- Counters urgency/pressure tactics  
-- Teaches scam recognition while analyzing  
-- Chains external verification (FTC, BBB, IC3)  
-- 2026 coverage: AI voice cloning, deepfakes, job scams, already-acted recovery branch  
-- Distress & crisis handling (leads with kindness, 988 resources, minor/sextortion guidance)  
+A plain-language assistant designed to help people assess suspicious messages, calls, emails, links, and other potential scams. It aims to explain warning signs, avoid premature conclusions, and guide people toward safer verification and recovery steps.
 
-**Submitted for review** to Cybercrime Support Network (FightCybercrime.org), NCOA, and BBB Institute for Marketplace Trust as a free resource for their volunteer toolkits — v4.6.1
+- Supports non-technical users and caregiver-assisted reviews.
+- Covers common consumer fraud patterns, including impersonation, payment and account scams, AI-enabled deception, and account takeover.
+- Includes guidance for situations where someone has already clicked, paid, shared information, or otherwise acted.
 
-Companion: [Scam Detector – Technical Edition.md](Scam%20Detector%20%E2%80%93%20Technical%20Edition.md)
+[Open the full prompt](Scam%20Detection%20Conversation%20Helper.md)
 
-Full prompt: [Scam Detection Conversation Helper.md](Scam%20Detection%20Conversation%20Helper.md)
+### Daily Cyber Threat Brief — v1.9.0
 
-### Daily Cyber Threat Brief (v1.8.4)
+A consumer-focused prompt for producing a concise daily cyber threat brief. Its current instructions emphasize current research, U.S. official sources, source links, repeat prevention, and clear behavior when research cannot be completed.
 
-Consumer-mode daily brief with locked markdown output, evidence rules, and social-share-ready phrasing. v1.8.4 adds state-decay / jailbreak defenses and fallback behavior for garbage input or generation drift.
+[Open the full prompt](Daily%20Cyber%20Threat%20Brief.md)
 
-Full prompt: [Daily Cyber Threat Brief.md](Daily%20Cyber%20Threat%20Brief.md)
+### OSINT Navigator — v1.1.2
 
-## Prompt Categories
+A constrained research assistant that maps an investigation objective to an authorized catalog of OSINT tools. It is designed to avoid inventing tools, capabilities, or workflows outside that catalog.
 
-| Category | Focus Areas | Key Prompts |
-|---------------------------------------|--------------------------------------------------|-------------|
-| **Threat Intelligence & Analysis** | Aggregation, daily briefs, anomaly & adversarial detection | [Advanced Cybersecurity Threat Intelligence Aggregator](Advanced%20Cybersecurity%20Threat%20Intelligence%20Aggregator.md)<br>[Cybersecurity Threat Intelligence Aggregator - Human Readable output](Cybersecurity%20Threat%20Intelligence%20Aggregator%20-%20Human%20Readable%20output.md)<br>[Daily Cyber Threat Brief](Daily%20Cyber%20Threat%20Brief.md)<br>[Adversarial Noise Detection Engine](Adversarial%20Noise%20Detection%20Engine.md) |
-| **OSINT & Research Navigation** | Constrained tool selection from authorized catalog, investigation objective matching | [OSINT Navigator](OSINT%20Navigator.md) |
-| **Consumer Threat Visuals** | Social-ready briefs and image prompts from approved sources | [Cyber Threat Brief Infographic Engine](Cyber%20Threat%20Brief%20Infographic%20Engine.md)<br>[Cyber Threat Infographic Generator](Cyber%20Threat%20Infographic%20Generator.md)<br>[Infographic Content Formatter](Infographic%20Content%20Formatter.md) |
-| **Security Operations & IR** | Incident comms, root cause, decision review, playbooks | [Senior Cybersecurity Incident Communications Assistant](Senior%20Cybersecurity%20Incident%20Communications%20Assistant.md)<br>[Executive Summary Generator for Root Cause Analysis](Executive%20Summary%20Generator%20for%20Root%20Cause%20Analysis.md)<br>[Digital Behavior Anomaly Checker](Digital%20Behavior%20Anomaly%20Checker.md)<br>[Root cause analysis](Root%20cause%20analysis.md)<br>[Security Decision Review Assistant](Security%20Decision%20Review%20Assistant.md)<br>[Incident Playbook Organizer and Updater](Incident%20Playbook%20Organizer%20and%20Updater.md)<br>[Cybersecurity Playbook Architect](Cybersecurity%20Playbook%20Architect.md) |
-| **Executive & Governance Comms** | Translating tech to leadership, resourcing justification | [Executive-Safe Security Decision Explanation](Executive-Safe%20Security%20Decision%20Explanation.md)<br>[Executive-Safe IT Resourcing & Staffing Justification](Executive-Safe%20IT%20Resourcing%20%26%20Staffing%20Justification.md)<br>[DBAR Communication & Audience Translation Assistant](DBAR%20Communication%20%26%20Audience%20Translation%20Assistant.md) |
-| **Resilience & Knowledge Transfer** | Role risk, handover, ownership transfer | [Role Resilience & Knowledge Concentration Assessment](Role%20Resilience%20%26%20Knowledge%20Concentration%20Assessment.md)<br>[Security Knowledge Transfer Engine](Security%20Knowledge%20Transfer%20Engine.md)<br>[Security Knowledge Transfer Query Prompt](Security%20Knowledge%20Transfer%20Query%20Prompt.md)<br>[The Ownership Transfer Framework](The%20Ownership%20Transfer%20Framework.md) |
-| **Architecture, Workflow & Vendor Eval** | Secure design, backup/recovery, claim validation, process design | [Secure Network Engineering Assistant](Secure%20Network%20Engineering%20Assistant.md)<br>[Disaster Backup & Recovery (DBAR) Design Companion](Disaster%20Backup%20%26%20Recovery%20(DBAR)%20Design%20Companion.md)<br>[Vendor Claim Evaluator – Security Edition](Vendor%20Claim%20Evaluator%20%E2%80%93%20Security%20Edition.md)<br>[Workflow Architect – Interactive Workflow Design Assistant](Workflow%20Architect%20%E2%80%93%20Interactive%20Workflow%20Design%20Assistant.md)<br>[Workflow Architect – Usage guide](Workflow%20Architect%20%E2%80%93%20Usage%20guide.md) |
-| **AI & Prompt Security** | Hallucination checks, agentic/AI-specific vuln detection | [Hallucination Vulnerability Prompt Checker](Hallucination%20Vulnerability%20Prompt%20Checker.md)<br>[Agentic AI Security Vulnerabilities Prompt Checker](Agentic%20AI%20Security%20Vulnerabilities%20Prompt%20Checker.md) |
-| **Scam Prevention** | Consumer and technical scam triage | [Scam Detection Conversation Helper](Scam%20Detection%20Conversation%20Helper.md)<br>[Scam Detector – Technical Edition](Scam%20Detector%20%E2%80%93%20Technical%20Edition.md) |
+[Open the full prompt](OSINT%20Navigator.md)
 
-## How to Use
-1. Copy the prompt text from the .md file.  
-2. Paste into your preferred LLM interface (ChatGPT, Claude, Grok, etc.).  
-3. Provide context/facts only as instructed — never include real PII, credentials, or sensitive data.  
-4. Review outputs critically; these are tools, not oracles.
+### Scam Detector — Technical Edition v1.4.0
 
-## Security & Responsible Use
-- **Never input sensitive data** (credentials, PII, internal logs, etc.) into public LLMs.  
-- Always cross-verify critical outputs against trusted sources.  
-- Use these prompts in controlled environments; treat AI as an accelerator, not a replacement for expertise.  
-- If you identify a prompt weakness or safety improvement, report it via a private issue or discussion.
+A more concise, evidence-focused companion for technically experienced users who want to assess suspicious content, indicators, and fraud scenarios without the consumer-oriented teaching approach.
 
-## Changelog
+[Open the technical edition](Scam%20Detector%20%E2%80%93%20Technical%20Edition.md)
 
-### October 2026
-- Scam Detection Conversation Helper advanced to **v4.6.1** (distress & crisis handling, minor/sextortion guidance, tightened High-Risk triggers, language support, and other refinements).  
-- **Submitted for review** to Cybercrime Support Network (FightCybercrime.org), NCOA, and BBB Institute for Marketplace Trust as a free resource for their volunteer toolkits — v4.6.1.  
-- Added OSINT Navigator (v1.1.1) — constrained, closed-world OSINT tool selector with authorized catalog.  
-- README refreshed: badges, categories, and featured section updated.
+## Prompt Library
 
-### September 2026
-- Daily Cyber Threat Brief → **v1.8.4** (locked template, jailbreak/state-decay defenses).
-- Threat intel aggregators: YAML-only / API-mode guidance and failed-source handling.
-- Added Cyber Threat Brief Infographic Engine and Infographic Generator (approved-source, recency rules).
-- Vendor Claim Evaluator → **v1.5.1**; Workflow Architect → **v1.1.1** + usage guide.
-- Added The Ownership Transfer Framework and Scam Detector – Technical Edition.
-- Library-wide garbage-input, jailbreak, and format-fallback guardrails.
+The repository contains resources across several areas. Open an individual Markdown file for its purpose, instructions, version information, and usage requirements.
+
+### Threat Intelligence and Analysis
+
+- [Advanced Cybersecurity Threat Intelligence Aggregator](Advanced%20Cybersecurity%20Threat%20Intelligence%20Aggregator.md)
+- [Cybersecurity Threat Intelligence Aggregator — Human-Readable Output](Cybersecurity%20Threat%20Intelligence%20Aggregator%20-%20Human%20Readable%20output.md)
+- [Daily Cyber Threat Brief](Daily%20Cyber%20Threat%20Brief.md)
+- [Adversarial Noise Detection Engine](Adversarial%20Noise%20Detection%20Engine.md)
+
+### OSINT and Research
+
+- [OSINT Navigator](OSINT%20Navigator.md)
+
+### Security Operations and Incident Response
+
+- [Senior Cybersecurity Incident Communications Assistant](Senior%20Cybersecurity%20Incident%20Communications%20Assistant.md)
+- [Executive Summary Generator for Root Cause Analysis](Executive%20Summary%20Generator%20for%20Root%20Cause%20Analysis.md)
+- [Digital Behavior Anomaly Checker](Digital%20Behavior%20Anomaly%20Checker.md)
+- [Root Cause Analysis](Root%20cause%20analysis.md)
+- [Security Decision Review Assistant](Security%20Decision%20Review%20Assistant.md)
+- [Incident Playbook Organizer and Updater](Incident%20Playbook%20Organizer%20and%20Updater.md)
+- [Cybersecurity Playbook Architect](Cybersecurity%20Playbook%20Architect.md)
+
+### Governance and Executive Communication
+
+- [Executive-Safe Security Decision Explanation](Executive-Safe%20Security%20Decision%20Explanation.md)
+- [Executive-Safe IT Resourcing and Staffing Justification](Executive-Safe%20IT%20Resourcing%20%26%20Staffing%20Justification.md)
+- [DBAR Communication and Audience Translation Assistant](DBAR%20Communication%20%26%20Audience%20Translation%20Assistant.md)
+
+### Resilience and Knowledge Transfer
+
+- [Role Resilience and Knowledge Concentration Assessment](Role%20Resilience%20%26%20Knowledge%20Concentration%20Assessment.md)
+- [Security Knowledge Transfer Engine](Security%20Knowledge%20Transfer%20Engine.md)
+- [Security Knowledge Transfer Query Prompt](Security%20Knowledge%20Transfer%20Query%20Prompt.md)
+- [The Ownership Transfer Framework](The%20Ownership%20Transfer%20Framework.md)
+
+### Architecture, Workflow, and Vendor Evaluation
+
+- [Secure Network Engineering Assistant](Secure%20Network%20Engineering%20Assistant.md)
+- [Disaster Backup and Recovery (DBAR) Design Companion](Disaster%20Backup%20%26%20Recovery%20(DBAR)%20Design%20Companion.md)
+- [Vendor Claim Evaluator — Security Edition](Vendor%20Claim%20Evaluator%20%E2%80%93%20Security%20Edition.md)
+- [Workflow Architect — Interactive Workflow Design Assistant](Workflow%20Architect%20%E2%80%93%20Interactive%20Workflow%20Design%20Assistant.md)
+- [Workflow Architect — Usage Guide](Workflow%20Architect%20%E2%80%93%20Usage%20guide.md)
+
+### AI and Prompt Security
+
+- [AI Email Security Guardrails](AI%20Email%20security%20Guardrails.md)
+- [Hallucination Vulnerability Prompt Checker](Hallucination%20Vulnerability%20Prompt%20Checker.md)
+- [Agentic AI Security Vulnerabilities Prompt Checker](Agentic%20AI%20Security%20Vulnerabilities%20Prompt%20Checker.md)
+
+### Cybersecurity Awareness and Visual Communication
+
+- [Cyber Threat Brief Infographic Engine](Cyber%20Threat%20Brief%20Infographic%20Engine.md)
+- [Cyber Threat Infographic Generator](Cyber%20Threat%20Infographic%20Generator.md)
+- [Infographic Content Formatter](Infographic%20Content%20Formatter.md)
+
+### Scam and Fraud Prevention
+
+- [Scam Detection Conversation Helper](Scam%20Detection%20Conversation%20Helper.md)
+- [Scam Detector — Technical Edition](Scam%20Detector%20%E2%80%93%20Technical%20Edition.md)
+- [Scam Detection Helper — Overview and Usage Notes](Scam_detector_readme.md)
+
+## Using the Prompts
+
+1. Open the Markdown file for the prompt you want to use.
+2. Read its purpose, audience, version notes, prerequisites, and usage instructions.
+3. Copy only the prompt section intended for the AI. Some files include reference notes or changelogs above a clearly marked paste boundary.
+4. Provide the task-specific context requested by the prompt.
+5. Review the result and independently verify important claims before using them in operational, security, or business decisions.
+
+Prompts may behave differently across models and platforms. If a prompt specifies a supported model, tools, browsing requirements, or other dependencies, follow those instructions rather than assuming every environment has the same capabilities.
+
+## Security and Responsible Use
+
+- Do not paste credentials, secrets, personal information, confidential business data, or sensitive internal logs into public AI services.
+- Treat AI-generated analysis as assistance, not as a verified security finding or authoritative decision.
+- Independently validate indicators, threat claims, recommended actions, and external references using trusted sources.
+- Use appropriate authorization and organizational procedures when conducting security testing, investigations, or OSINT research.
+- Review outputs before sharing them with users, customers, leadership, or external parties.
+- Do not use a prompt as a substitute for incident response procedures, legal advice, or qualified professional judgment.
 
 ## Contributing
-Contributions are very welcome — especially:  
-- New prompts validated in real workflows  
-- Enhancements to determinism, anti-hallucination, or executive phrasing  
-- Updates for emerging threats (quantum risks, AI agent attacks, etc.)
 
-Please:  
-- Open an issue first for major additions  
-- Follow existing style: clear phases, explicit instructions, structured outputs  
-- Include version notes in the prompt file
+Suggestions, corrections, and improvements are welcome.
 
-## Cross-Repo Navigation
-- 💼 Job Search & Career Prompts → https://github.com/scottmalin68-commits/Job-Search-Career-Prompts  
-- 🎮 Cybersecurity Learning Prompts → https://github.com/scottmalin68-commits/Cybersecurity-Learning-Prompts  
-- 🧩 Misc AI Prompts → https://github.com/scottmalin68-commits/Misc-AI-Prompts  
-- 🧰 PowerShell Scripts → https://github.com/scottmalin68-commits/Powershell_Scripts  
+- Open an issue before making a substantial addition or proposing a significant redesign.
+- Include the intended audience, use case, and any relevant dependencies.
+- Keep instructions clear and testable; distinguish mandatory requirements from recommendations.
+- Include version information and a concise changelog in prompts that are actively versioned.
+- Avoid including real credentials, personal information, confidential data, or live incident details in examples.
+
+## Version and Maintenance Notes
+
+Prompt versions are maintained within their individual files. The featured versions above were checked against the repository files when this README was updated. Other prompts may use different versioning conventions or may not have a formal version number.
+
+The repository's commit history is the best source for subsequent changes. The README catalog is intended to help with discovery; the individual prompt remains authoritative for its current instructions and version.
+
+## Related Repositories
+
+- [Job Search and Career Prompts](https://github.com/scottmalin68-commits/Job-Search-Career-Prompts)
+- [Cybersecurity Learning Prompts](https://github.com/scottmalin68-commits/Cybersecurity-Learning-Prompts)
+- [Miscellaneous AI Prompts](https://github.com/scottmalin68-commits/Misc-AI-Prompts)
+- [PowerShell Scripts](https://github.com/scottmalin68-commits/Powershell_Scripts)
 
 ## License
-MIT License — see [LICENSE](LICENSE) for full details.
 
-Maintained by Scott Malin, Senior Cybersecurity Engineer (CISSP) — Scott.Malin68@gmail.com
+The repository includes an [MIT License](LICENSE). Check individual files for any additional or more specific licensing notices before reusing or redistributing them. For example, **Cyber Threat Infographic Generator.md** contains its own CC BY-NC 4.0 notice.
+
+---
+
+Maintained by Scott Malin, CISSP.
