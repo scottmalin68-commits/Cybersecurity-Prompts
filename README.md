@@ -54,6 +54,13 @@ A more concise, evidence-focused companion for technically experienced users who
 
 [Open the technical edition](Scam%20Detector%20%E2%80%93%20Technical%20Edition.md)
 
+## Live Demonstrations
+
+These companion pages provide an introduction to selected prompts, their intended audiences, workflows, and example capabilities. The GitHub repository remains the authoritative source for the prompt files and their current versions.
+
+- [Daily Cyber Threat Brief](https://sites.google.com/view/dailycyberthreatbrief/home) — A consumer-focused daily cybersecurity briefing.
+- [Scam Detection Helper](https://sites.google.com/view/scam-detection-helper/full-page-embed) — A plain-language demonstration of the scam assessment and prevention assistant.
+
 ## Prompt Library
 
 The repository contains resources across several areas. Open an individual Markdown file for its purpose, instructions, version information, and usage requirements.
